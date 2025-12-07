@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Collaboration Services</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+html, body {
+  width:100%;
+  overflow-x:hidden;
+  text-align:center; /* FORCE CENTER BY DEFAULT */
+}
+body{background:#f5f6fa;}
+
+/* HERO SECTION */
+.hero{
+  background:url('itm4.webp')
+  center/cover no-repeat;
+  position:relative;
+  color:#fff;
+  padding:90px 20px;
+  width:100%;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.55);
+}
+.hero .inner{
+  position:relative;
+  z-index:2;
+  max-width:900px;
+  margin:auto;
+}
+.hero h1{font-size:2.7rem;margin-bottom:15px;font-weight:700;}
+.hero p{font-size:1.1rem;line-height:1.6;opacity:0.95;}
+
+/* SECTION WRAPPER */
+.section{
+  max-width:1200px;
+  margin:60px auto;
+  padding:0 20px;
+}
+.section-title h2{
+  font-size:2rem;
+  margin-bottom:10px;
+  color:#1c1c1c;
+}
+.section-title p{
+  color:#555;
+  font-size:1rem;
+}
+
+/* SERVICES GRID */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+  width:100%;
+}
+.card{
+  background:#fff;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.08);
+  transition:0.3s ease;
+  text-align:center; /* ENSURE CENTER */
+}
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 8px 25px rgba(0,0,0,0.12);
+}
+.card i{
+  font-size:2.4rem;
+  color:#1565c0;
+  margin-bottom:15px;
+}
+
+/* FEATURES SECTION */
+.features-box{
+  background:url('itm5.webp')
+  center/cover no-repeat;
+  position:relative;
+  color:#fff;
+  padding:80px 20px;
+  border-radius:12px;
+}
+.features-box::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.55);
+  border-radius:12px;
+}
+.features-inner{
+  position:relative;
+  z-index:2;
+  max-width:1000px;
+  margin:auto;
+}
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+.feature{
+  background:rgba(255,255,255,0.12);
+  padding:25px;
+  border-radius:10px;
+  backdrop-filter:blur(3px);
+  text-align:center;
+}
+.feature i{
+  font-size:2rem;
+  margin-bottom:10px;
+  color:#90caf9;
+}
+
+/* MOBILE FIXES */
+@media(max-width:600px){
+  .hero h1{
+    font-size:2rem;
+  }
+  .hero p{
+    font-size:1rem;
+  }
+
+  .section{
+    padding:0 15px;
+  }
+
+  .services{
+    gap:18px; /* Reduce gaps for mobile */
+  }
+
+  .card{
+    padding:20px;
+  }
+
+  .features-grid{
+    gap:18px;
+  }
+
+  .features-box{
+    padding:60px 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div id="header-placeholder"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="inner">
+    <h1>Advanced IT Collaboration Services</h1>
+    <p>Enhance communication, teamwork, and productivity using advanced tools that help your teams collaborate smarter and faster.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section">
+  <div class="section-title">
+    <h2>Our Collaboration Solutions</h2>
+    <p>Powerful tools that help teams work together easily.</p>
+  </div>
+
+  <div class="services">
+
+    <div class="card">
+      <i class="fa-solid fa-users"></i>
+      <h3>Team Collaboration Hubs</h3>
+      <p>Create centralized team workspaces with real-time communication.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-comment-dots"></i>
+      <h3>Instant Messaging</h3>
+      <p>Secure and fast messaging with organized channels and alerts.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-chalkboard-user"></i>
+      <h3>Virtual Whiteboards</h3>
+      <p>Powerful brainstorming and planning with visual collaboration.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-cloud-arrow-up"></i>
+      <h3>Cloud File Sharing</h3>
+      <p>Share and manage documents with version control and security.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section">
+  <div class="features-box">
+    <div class="features-inner">
+
+      <h2>Why Choose Our Collaboration Tools?</h2>
+
+      <div class="features-grid">
+
+        <div class="feature">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h4>Enterprise Security</h4>
+          <p>End-to-end encryption ensures your communication stays private.</p>
+        </div>
+
+        <div class="feature">
+          <i class="fa-solid fa-gears"></i>
+          <h4>Deep Integrations</h4>
+          <p>Connect with Teams, Zoom, Outlook, Google Workspace, and more.</p>
+        </div>
+
+        <div class="feature">
+          <i class="fa-solid fa-clock"></i>
+          <h4>Real-Time Collaboration</h4>
+          <p>Work together instantly on documents, tasks, and messages.</p>
+        </div>
+
+        <div class="feature">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <h4>Multi-Device Support</h4>
+          <p>Seamless experience on mobile, desktop, and tablet.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div id="footer-placeholder"></div>    
+
+<script>
+  // Load header
+  fetch('header2.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('header-placeholder').innerHTML = data;
+
+      // Header Interactions
+      const menuBtn = document.querySelector('.menu-btn');
+      const homeArrow = document.querySelector('.home-link span');
+
+      menuBtn?.addEventListener('click', () => {
+        document.getElementById('navBar').classList.toggle('active');
+      });
+
+      homeArrow?.addEventListener('click', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        const li = event.target.closest('li');
+        li.classList.toggle('show-submenu');
+      });
+    });
+
+  // Load footer
+  fetch('footer2.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('footer-placeholder').innerHTML = data;
+
+      // Subscribe button JS (after footer is loaded)
+      const subscribeBtn = document.getElementById('subscribeButton');
+      const emailInput = document.getElementById('newsletterEmail');
+      const emailError = document.getElementById('emailError');
+
+      subscribeBtn?.addEventListener('click', function(e) {
+        const email = emailInput.value.trim();
+        const valid = /^[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/;
+
+        if (valid.test(email)) {
+          // Redirect to 404error.html only if email is valid
+          window.location.href = '404error.html';
+        } else {
+          e.preventDefault();
+          emailError.style.display = 'block';
+          emailInput.style.border = '2px solid #ff7a00';
+        }
+      });
+
+      emailInput?.addEventListener('input', function() {
+        emailError.style.display = 'none';
+        emailInput.style.border = 'none';
+      });
+    });
+
+  // Animate service boxes on scroll
+  const serviceBoxes = document.querySelectorAll('.service-box');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach((entry, index) => {
+      if(entry.isIntersecting){
+        entry.target.style.animation = `fadeInUp 0.8s forwards`;
+        entry.target.style.animationDelay = `${index * 0.2}s`;
+      }
+    });
+  }, {threshold:0.2});
+  serviceBoxes.forEach(box => observer.observe(box));
+</script>
+
+</body>
+</html>
